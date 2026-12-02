@@ -55,3 +55,25 @@ main.wrap .say:not(.g) .bubble::after { border-right-color: var(--bubble-pastel)
 main.wrap .say.g .bubble::after { border-left-color: var(--bubble-pastel); }
 
 html body main.wrap .warn::before { color: #621f1e !important; }
+
+/* v6 — thin-border cleanup for legacy components (bubbles, cheat-sheet cards, dividers, tables). */
+main.wrap .era{transform:none!important;box-shadow:none!important;font:700 clamp(1.3rem,3vw,1.75rem)/1.25 Georgia,serif!important;letter-spacing:-.01em;text-align:center;color:#142e4d!important}
+main.wrap .era small{font:400 .95rem/1.5 Arial,sans-serif!important;color:#465b70;margin-top:4px}
+main.wrap .say .bubble{border:1px solid #d6e1e5!important;border-radius:12px}
+main.wrap .say .bubble::before{border-right-color:#d6e1e5}
+main.wrap .say.g .bubble::before{border-left-color:#d6e1e5;border-right-color:transparent}
+main.wrap .say .av{border:1px solid #8eabb5!important}
+main.wrap .question,main.wrap .cheat .question{border:1px solid #d6e1e5!important;border-radius:12px;background:#fff!important;color:#142e4d!important}
+main.wrap .question h3{font:700 1.1rem/1.35 Georgia,serif!important;color:#142e4d}
+main.wrap table.vs{border-collapse:separate;border-spacing:0;border:1px solid #d6e1e5;border-radius:12px;overflow:hidden;margin:4px 0}
+main.wrap table.vs th,main.wrap table.vs td{border:0!important;border-top:1px solid #d6e1e5!important;padding:10px 12px;font:400 .95rem/1.5 Arial,sans-serif;color:#142e4d}
+main.wrap table.vs thead th{border-top:0!important;background:#eaf2f8!important;color:#142e4d!important;font:700 .78rem/1.35 Arial,sans-serif!important;letter-spacing:.06em!important;text-transform:uppercase}
+main.wrap table.vs td:first-child{font-weight:700}
+main.wrap .reading ol.clean,main.wrap .reading ul.clean{gap:8px}
+main.wrap .reading .source-note{font-size:.85rem!important;color:#465b70}
+@media(max-width:640px){
+ main.wrap table.vs.stk{border:0;border-radius:0;overflow:visible}
+ main.wrap table.vs.stk tr{border:1px solid #d6e1e5!important;border-radius:12px;overflow:hidden;background:#fff}
+ main.wrap table.vs.stk td{border-top:1px solid #d6e1e5!important;font-size:16px!important}
+ main.wrap table.vs.stk td:first-child{border-top:0!important;background:#e6f2ef!important;color:#142e4d!important;font:700 1rem/1.4 Arial,sans-serif!important;letter-spacing:0}
+}

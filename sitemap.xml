@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://health.srinipresents.com/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/01-why-can-my-blood-pressure-be-high/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/02-why-is-my-sugar-high-without-sweets/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/03-why-does-my-chest-burn-after-dinner/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/04-why-am-i-always-tired-cold-and-gaining-weight/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypertension/01-why-can-my-blood-pressure-be-high/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/diabetes/01-why-is-my-sugar-high-without-sweets/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/acid-reflux/01-why-does-my-chest-burn-after-dinner/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypothyroidism/01-why-am-i-always-tired-cold-and-gaining-weight/</loc></url>
   <url><loc>https://health.srinipresents.com/health/05-why-does-my-headache-make-light-noise-and-smells-unbearable/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/06-why-do-i-start-wheezing-at-night/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/07-why-does-my-scan-show-fatty-liver/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/asthma/01-why-do-i-start-wheezing-at-night/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fatty-liver/01-why-does-my-scan-show-fatty-liver/</loc></url>
   <url><loc>https://health.srinipresents.com/health/08-why-do-i-feel-exhausted-after-climbing-stairs/</loc></url>
   <url><loc>https://health.srinipresents.com/health/09-how-can-a-tiny-stone-cause-such-terrible-pain/</loc></url>
   <url><loc>https://health.srinipresents.com/health/10-why-do-i-snore-loudly-and-still-wake-up-exhausted/</loc></url>
@@ -19,21 +19,21 @@
   <url><loc>https://health.srinipresents.com/health/16-why-does-everything-look-cloudy-even-with-my-glasses/</loc></url>
   <url><loc>https://health.srinipresents.com/health/17-why-does-my-skin-keep-itching-with-no-rash/</loc></url>
   <url><loc>https://health.srinipresents.com/health/18-why-does-my-stomach-keep-bloating/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/19-how-can-a-small-fall-cause-a-major-fracture/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/20-how-can-a-heart-artery-become-blocked-without-warning/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/osteoporosis/01-how-can-a-small-fall-cause-a-major-fracture/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/coronary-artery-disease/01-how-can-a-heart-artery-become-blocked-without-warning/</loc></url>
   <url><loc>https://health.srinipresents.com/health/21-why-does-it-burn-every-time-i-pass-urine/</loc></url>
   <url><loc>https://health.srinipresents.com/health/22-why-do-i-keep-getting-mouth-ulcers/</loc></url>
   <url><loc>https://health.srinipresents.com/health/23-why-do-i-sneeze-ten-times-every-morning/</loc></url>
   <url><loc>https://health.srinipresents.com/health/24-why-wont-my-cough-go-away/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/25-why-are-my-periods-irregular-and-my-weight-increasing/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/pcos/01-why-are-my-periods-irregular-and-my-weight-increasing/</loc></url>
   <url><loc>https://health.srinipresents.com/health/26-atrial-fibrillation/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/28-high-cholesterol/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/high-cholesterol/01-high-cholesterol/</loc></url>
   <url><loc>https://health.srinipresents.com/health/29-prediabetes/</loc></url>
   <url><loc>https://health.srinipresents.com/health/30-heart-failure/</loc></url>
   <url><loc>https://health.srinipresents.com/health/31-stroke/</loc></url>
   <url><loc>https://health.srinipresents.com/health/32-thyroid-nodule-goitre/</loc></url>
   <url><loc>https://health.srinipresents.com/health/33-hyperthyroidism/</loc></url>
-  <url><loc>https://health.srinipresents.com/health/34-chronic-kidney-disease/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/chronic-kidney-disease/01-chronic-kidney-disease/</loc></url>
   <url><loc>https://health.srinipresents.com/health/35-dengue/</loc></url>
   <url><loc>https://health.srinipresents.com/health/27-urticaria-hives/</loc></url>
   <url><loc>https://health.srinipresents.com/health/36-typhoid-fever/</loc></url>
@@ -318,4 +318,60 @@
   <url><loc>https://health.srinipresents.com/health/ortho/trauma-first-aid/open-fracture/</loc></url>
   <url><loc>https://health.srinipresents.com/health/ortho/trauma-first-aid/plaster-cast-care/</loc></url>
   <url><loc>https://health.srinipresents.com/health/ortho/trauma-first-aid/roadside-first-aid/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypertension/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypertension/02-how-do-i-check-my-bp-at-home/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypertension/03-how-much-salt-is-too-much/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypertension/04-do-i-need-bp-tablets-for-life/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypertension/05-why-is-my-bp-still-high-on-tablets/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/diabetes/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/diabetes/02-what-should-my-sugar-numbers-be/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/diabetes/03-can-i-eat-rice-chapati-and-fruit/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/diabetes/04-do-diabetes-tablets-damage-kidneys/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/diabetes/05-hypoglycaemia-what-to-do-if-sugar-drops-low/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypothyroidism/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypothyroidism/02-do-i-need-thyroxine-for-life/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypothyroidism/03-how-to-take-thyroid-tablet/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypothyroidism/04-what-should-my-tsh-be-on-treatment/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/hypothyroidism/05-pregnancy-with-underactive-thyroid/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/high-cholesterol/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/high-cholesterol/02-do-i-need-statins-for-life/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/high-cholesterol/03-are-statins-safe-liver-sugar-memory/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/high-cholesterol/04-ghee-coconut-oil-and-eggs/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/high-cholesterol/05-hypertriglyceridaemia-very-high-triglycerides/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/coronary-artery-disease/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/coronary-artery-disease/02-is-my-heart-fixed-after-a-stent/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/coronary-artery-disease/03-blood-thinners-after-a-stent/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/coronary-artery-disease/04-life-after-a-heart-attack/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/coronary-artery-disease/05-angina-chest-pain-after-a-heart-attack/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/chronic-kidney-disease/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/chronic-kidney-disease/02-what-can-i-eat/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/chronic-kidney-disease/03-medicines-that-harm-kidneys/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/chronic-kidney-disease/04-will-i-need-dialysis/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/chronic-kidney-disease/05-kidney-failure-what-is-dialysis-like/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/asthma/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/asthma/02-are-inhalers-habit-forming/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/asthma/03-am-i-using-my-inhaler-right/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/asthma/04-why-does-my-asthma-keep-flaring/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/asthma/05-childhood-asthma-will-my-child-outgrow-it/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fatty-liver/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fatty-liver/02-what-do-my-fibroscan-numbers-mean/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fatty-liver/03-is-there-a-medicine-or-tonic/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fatty-liver/04-can-i-still-drink-alcohol/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fatty-liver/05-cirrhosis-can-fatty-liver-turn-into-cirrhosis/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/pcos/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/pcos/02-is-there-a-special-pcos-diet/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/pcos/03-pill-metformin-or-inositol/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/pcos/04-hirsutism-facial-hair-acne-and-hair-thinning/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/pcos/05-pcos-in-teenagers-could-my-daughter-have-pcos/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/acid-reflux/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/acid-reflux/02-gerd-are-acidity-tablets-safe-long-term/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/acid-reflux/03-h-pylori-could-it-be-causing-my-acidity/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/acid-reflux/04-heartburn-in-pregnancy-what-can-i-safely-take/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/acid-reflux/05-barretts-oesophagus-does-it-mean-cancer/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fever/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fever/01-when-should-i-worry-about-a-fever/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fever/02-viral-fever-do-i-need-antibiotics/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fever/03-malaria-could-my-fever-with-chills-be-malaria/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/fever/04-fever-in-children-what-do-i-do-at-night/</loc></url>
+  <url><loc>https://health.srinipresents.com/health/osteoporosis/</loc></url>
 </urlset>
